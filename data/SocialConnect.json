@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1764429812300,
+    "content": "This is my first social media post!",
+    "author": "Shada",
+    "status": "published",
+    "createdAt": "2025-11-29T15:23:32.300Z",
+    "likes": 0,
+    "tags": [
+      "fun",
+      "life"
+    ]
+  },
+  {
+    "id": 1764473710893,
+    "content": "This is my first social media post!",
+    "author": "Shada",
+    "status": "published",
+    "createdAt": "2025-11-30T03:35:10.893Z",
+    "likes": 0,
+    "tags": [
+      "Like",
+      "unlike"
+    ]
+  }
+]
